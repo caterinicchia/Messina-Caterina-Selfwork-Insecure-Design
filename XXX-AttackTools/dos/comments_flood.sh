@@ -1,10 +1,12 @@
 #!/bin/bash
 
-URL="http://localhost:8000/articles/1/comments"
+URL="http://localhost:8000/articles/30/comments"
 NUM_REQUESTS=100
-CSRF_TOKEN="smDj0QeOvDKucPgrsFQeVI4t3H2P5gqVKNOab8XM"
-SESSION_COOKIE="laravel_session=eyJpdiI6IkNYc1JQdDFjdWtYRXh5aFpGOUNUV1E9PSIsInZhbHVlIjoiTUlJYmlTM1FJNTFsSHpIcmo2Q0d1alliVDkzRzdlaWk0SjlueHk4UGlWbVZUdG1ybzA0WXNZQmJ5TGJXWHVQbFBnazJiZmc2UlFWRFF2UGxJSUZGUjFvQVJwWjVvYmlXVG13RUZYOWJ0NUF2My9pelh1akp4YVF2bGhwYU52QUkiLCJtYWMiOiIzMDA5ODczMTQwOTM2ZjRmOGU0NTNmYzMwZDI2ZWJhMmY0YTFkMjNlYjNiZDU5Yzk0N2ViZTk2OTE5M2ViOTFjIiwidGFnIjoiIn0%3D"
-
+CSRF_TOKEN="beux9RYZm3Dbpfo9j1XYkV0kSpZrTKTaaYeiz1HV"
+SESSION_COOKIE="laravel_session=eyJpdiI6InBRSU1MMW5jUWE2eUZwaD
+RjdHc3Tnc9PSIsInZhbHVlIjoicitPVzRQUi8xMGtCdzQrQ2hDaHBGc2pjVjNh
+dzVyT3UyUkpWU3J2dEsvcHJMeXZEY21KMG9leUcvZEI1SnQ1UjdReEJPRWVlTj
+dZTC8w"
 send_comment(){
     local comment_number=$1
     curl -s -H "Cookie: $SESSION_COOKIE" -X POST -d "content= commento casuale $1&_token=$CSRF_TOKEN" "$URL"
